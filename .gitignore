@@ -1,0 +1,30 @@
+﻿# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Private keys and credentials
+*.pem
+*.key
+secrets.*
+service-role*.json
+*-service-role*
+
+# Dependencies
+node_modules/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.backup
+
+# Backups and archives
+backups/
+backup/
+*.zip
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
